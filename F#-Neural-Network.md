@@ -1,5 +1,3 @@
-# F# Neural Network
-
 A small F# library that allows for the creation of scalable fully-connected neural networks. It was developed for and built entirely using F#.
 
 - [Usage](#usage)
